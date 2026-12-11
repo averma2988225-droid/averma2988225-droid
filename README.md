@@ -4,11 +4,10 @@
 <img src="assets/hacker-typing.svg" width="100%" alt="Hooded hacker typing while monitors scroll code"/>
 
 ```text
-    _____  ____  _______ __  __
-   /   \ \/ / / / / ___// / / /
-  / /| |\  / / / /\__ \/ /_/ / 
- / ___ |/ / /_/ /___/ / __  /  
-/_/  |_/_/\____//____/_/ /_/   
+   ___  __  ____  __________ __
+  / _ | \ \/ / / / / __/ // /
+ / __ |  \  / /_/ /\ \/ _  / 
+/_/ |_|  /_/\____/___/_//_/  
 ```
 
 # Welcome to Ayush's Digital Universe
@@ -17,20 +16,19 @@ I build practical products across AI/ML, intelligent dashboards, security-focuse
 
 <br clear="right"/>
 
+</div>
+
 ---
 
 ## Featured Projects
 
 <div align="center">
 
-| Project | Description | Tech |
-|---|---|---|
-| **MITRA** | Suicide prevention app. AI-assisted platform for mental stability and interactive support. | `JavaScript` |
-| **DDOS-AI-Detector** | Real-time ML DDoS detection dashboard with live inference engine and alert system. | `Python` |
-| **QueryViz** | Conversational BI dashboard with FastAPI + Gemini 2.5 Flash text-to-SQL and Next.js 14. | `Python` |
-| **Red vs Blue RL Sim** | PPO attacker vs defender on 5-node network using Stable-Baselines3 and Gymnasium. | `Python` |
-| **UPI Fraud Checker** | Isolation Forest + Logistic Regression fraud detection with a Flask dashboard. | `HTML` `Python` |
-| **BOMB-AI-DETECTOR** | TypeScript-powered explosive detection AI system with layered-risk architecture. | `TypeScript` |
+<img src="./assets/featured-projects.svg" width="100%" alt="C:\Featured_Projects - Windows 95 Explorer"/>
+
+<br/>
+
+**[MITRA](https://github.com/averma2988225-droid/MITRA)** · **[DDOS-AI-Detector](https://github.com/averma2988225-droid/DDOS-AI-Detector)** · **QueryViz** · **[Red_vs_Blue_RL_Sim](https://github.com/averma2988225-droid/RED-TEAM-VS-BLUE-TEAM)** · **[UPI_Fraud_Checker](https://github.com/averma2988225-droid/Upi-_Fraud_checker)** · **THREATSPECTRA**
 
 </div>
 
@@ -38,12 +36,11 @@ I build practical products across AI/ML, intelligent dashboards, security-focuse
 
 ## Technology Stack
 
-| Category | Technologies |
-|---|---|
-| Languages | Python, JavaScript, TypeScript, SQL, C++ |
-| AI / ML | scikit-learn, Stable-Baselines3, Gymnasium, Gemini API |
-| Web | Next.js, React, Flask, FastAPI, Firebase |
-| Tools | Arduino, Linux, Git, MySQL |
+<div align="center">
+
+<img src="./assets/tech-arsenal.svg" width="100%" alt="Tech_Arsenal.exe - System Properties"/>
+
+</div>
 
 ---
 
@@ -51,12 +48,7 @@ I build practical products across AI/ML, intelligent dashboards, security-focuse
 
 <div align="center">
 
-| Metric | Value |
-|---|---:|
-| Public repositories | `20+` |
-| Contributions | `59` |
-| Followers | `16` |
-| Top languages | `Python`, `TypeScript`, `JavaScript`, `HTML` |
+<img src="./assets/system-telemetry.svg" width="100%" alt="Administrator: Command Prompt - System_Telemetry"/>
 
 </div>
 
