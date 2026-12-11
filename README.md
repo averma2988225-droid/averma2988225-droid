@@ -4,10 +4,11 @@
 <img src="assets/hacker-typing.svg" width="100%" alt="Hooded hacker typing while monitors scroll code"/>
 
 ```text
-    ___   __  ____  _______ __  __
-   /   | / / / / / / / ___// / / /
-  / /| |/ /_/ / /_/ /\__ \/ /_/ /
- /_/ |_| /___/\____//____/_/ /_/
+    ___   __  __ __  __ _____ __  __
+   /   | / / / // / / // ___// / / /
+  / /| |/ /_/ // / / / \__ \/ /_/ / 
+ / ___ |\__, // /_/ / ___/ / __  /  
+/_/  |_/____/ \____/ /____/_/ /_/   
 ```
 
 # Welcome to Ayush's Digital Universe
@@ -69,7 +70,7 @@ I build practical products across AI/ML, intelligent dashboards, security-focuse
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:averma2988225@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/averma2988225-droid)
 
-`CREEPY ELECTRON OS v2026` · Made with love in India
+<p align="center"><code>CREEPY ELECTRON OS v2026</code></p>
 
 </div>
 
