@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%">
+  <style>
+    .win-font { font-family: 'Tahoma', 'MS Sans Serif', Arial, sans-serif; }
+    .mono-font { font-family: 'Courier New', Consolas, monospace; }
+  </style>
+
+  <!-- Outer Window Frame -->
+  <rect x="0" y="0" width="900" height="260" fill="#C0C0C0"/>
+  <path d="M0 0 H900 V2 H2 V260 H0 Z" fill="#FFFFFF"/>
+  <path d="M898 2 H900 V260 H0 V258 H898 Z" fill="#000000"/>
+  <path d="M896 4 H898 V258 H2 V256 H896 Z" fill="#808080"/>
+
+  <!-- Title Bar -->
+  <rect x="4" y="4" width="892" height="26" fill="#000080"/>
+  <!-- Mini Notepad Icon -->
+  <rect x="10" y="9" width="14" height="16" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+  <rect x="10" y="9" width="14" height="4" fill="#008080"/>
+  <line x1="13" y1="16" x2="21" y2="16" stroke="#000000" stroke-width="1"/>
+  <line x1="13" y1="19" x2="21" y2="19" stroke="#000000" stroke-width="1"/>
+  <line x1="13" y1="22" x2="18" y2="22" stroke="#000000" stroke-width="1"/>
+  <text x="32" y="21" class="win-font" font-size="13" font-weight="bold" fill="#FFFFFF">README_Tasks.txt - Notepad</text>
+
+  <!-- Window Controls [_][□][X] -->
+  <g transform="translate(826, 7)">
+    <rect x="0" y="0" width="20" height="19" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <path d="M1 1 H19 V2 H2 V18 H1 Z" fill="#FFFFFF"/>
+    <line x1="5" y1="14" x2="14" y2="14" stroke="#000000" stroke-width="2"/>
+
+    <rect x="22" y="0" width="20" height="19" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <path d="M23 1 H41 V2 H24 V18 H23 Z" fill="#FFFFFF"/>
+    <rect x="27" y="4" width="10" height="10" fill="none" stroke="#000000" stroke-width="1.5"/>
+    <line x1="27" y1="5" x2="37" y2="5" stroke="#000000" stroke-width="2.5"/>
+
+    <rect x="46" y="0" width="20" height="19" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <path d="M47 1 H65 V2 H48 V18 H47 Z" fill="#FFFFFF"/>
+    <line x1="51" y1="5" x2="61" y2="14" stroke="#000000" stroke-width="2"/>
+    <line x1="61" y1="5" x2="51" y2="14" stroke="#000000" stroke-width="2"/>
+  </g>
+
+  <!-- Menu Bar -->
+  <rect x="4" y="30" width="892" height="24" fill="#C0C0C0"/>
+  <text x="14" y="46" class="win-font" font-size="12" fill="#000000">File</text>
+  <line x1="14" y1="48" x2="21" y2="48" stroke="#000000" stroke-width="1"/>
+  <text x="50" y="46" class="win-font" font-size="12" fill="#000000">Edit</text>
+  <line x1="50" y1="48" x2="57" y2="48" stroke="#000000" stroke-width="1"/>
+  <text x="88" y="46" class="win-font" font-size="12" fill="#000000">Search</text>
+  <line x1="88" y1="48" x2="95" y2="48" stroke="#000000" stroke-width="1"/>
+  <text x="142" y="46" class="win-font" font-size="12" fill="#000000">Help</text>
+  <line x1="142" y1="48" x2="149" y2="48" stroke="#000000" stroke-width="1"/>
+
+  <!-- Sunken Notepad Canvas -->
+  <rect x="10" y="56" width="880" height="192" fill="#FFFFFF"/>
+  <path d="M10 56 H890 V58 H12 V248 H10 Z" fill="#808080"/>
+  <path d="M12 58 H888 V60 H14 V246 H12 Z" fill="#000000"/>
+  <path d="M888 58 H890 V248 H10 V246 H888 Z" fill="#FFFFFF"/>
+
+  <!-- Classic Right Scrollbar -->
+  <rect x="870" y="58" width="18" height="188" fill="#DFDFDF"/>
+  <rect x="870" y="58" width="18" height="18" fill="#C0C0C0" stroke="#808080" stroke-width="1"/>
+  <polygon points="879,63 874,70 884,70" fill="#000000"/>
+  <rect x="870" y="76" width="18" height="72" fill="#C0C0C0" stroke="#808080" stroke-width="1"/>
+  <path d="M871 77 H887 V78 H872 V147 H871 Z" fill="#FFFFFF"/>
+  <rect x="870" y="228" width="18" height="18" fill="#C0C0C0" stroke="#808080" stroke-width="1"/>
+  <polygon points="879,241 874,234 884,234" fill="#000000"/>
+
+  <!-- Notepad Text Content -->
+  <text x="26" y="88" class="mono-font" font-size="14.5" font-weight="bold" fill="#000080">&gt;</text>
+  <text x="44" y="88" class="mono-font" font-size="14.5" font-weight="bold" fill="#111111">Multi-agent AI systems &amp; low-latency inference pipelines</text>
+
+  <text x="26" y="124" class="mono-font" font-size="14.5" font-weight="bold" fill="#000080">&gt;</text>
+  <text x="44" y="124" class="mono-font" font-size="14.5" font-weight="bold" fill="#111111">Adversarial reinforcement learning, cybersecurity &amp; automated threat detection</text>
+
+  <text x="26" y="160" class="mono-font" font-size="14.5" font-weight="bold" fill="#000080">&gt;</text>
+  <text x="44" y="160" class="mono-font" font-size="14.5" font-weight="bold" fill="#111111">Full-stack web platforms with Python, TypeScript, Flask, FastAPI &amp; Next.js</text>
+
+  <text x="26" y="196" class="mono-font" font-size="14.5" font-weight="bold" fill="#000080">&gt;</text>
+  <text x="44" y="196" class="mono-font" font-size="14.5" font-weight="bold" fill="#111111">High-impact open-source contributions &amp; collaborative developer tooling</text>
+
+  <!-- Blinking Cursor -->
+  <rect x="26" y="218" width="8" height="16" fill="#000080">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
