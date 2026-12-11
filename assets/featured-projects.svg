@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="100%">
+  <defs>
+    <style>
+      .win-font { font-family: 'Tahoma', 'MS Sans Serif', Arial, sans-serif; }
+      .mono-font { font-family: 'Courier New', Consolas, monospace; }
+    </style>
+    <g id="win-folder">
+      <path d="M2,6 L14,6 L17,10 L38,10 L38,32 L2,32 Z" fill="#FFCC00" stroke="#000000" stroke-width="1.5"/>
+      <path d="M2,12 L38,12 L38,32 L2,32 Z" fill="#FFE066" stroke="#000000" stroke-width="1.5"/>
+      <line x1="3" y1="13.5" x2="37" y2="13.5" stroke="#FFFFFF" stroke-width="1.2"/>
+      <rect x="4" y="25" width="9" height="7" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+      <path d="M6,30 L10,27 M10,27 L7.5,27 M10,27 L10,29.5" stroke="#000080" stroke-width="1.2" fill="none"/>
+    </g>
+  </defs>
+
+  <!-- Outer Window Frame (#C0C0C0 with 3D Bevel) -->
+  <rect x="0" y="0" width="900" height="430" fill="#C0C0C0"/>
+  <line x1="0" y1="0" x2="900" y2="0" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="0" y1="0" x2="0" y2="430" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="2" y1="2" x2="898" y2="2" stroke="#DFDFDF" stroke-width="1"/>
+  <line x1="2" y1="2" x2="2" y2="428" stroke="#DFDFDF" stroke-width="1"/>
+  <line x1="0" y1="429" x2="900" y2="429" stroke="#000000" stroke-width="2"/>
+  <line x1="899" y1="0" x2="899" y2="430" stroke="#000000" stroke-width="2"/>
+  <line x1="2" y1="427" x2="898" y2="427" stroke="#808080" stroke-width="1.5"/>
+  <line x1="897" y1="2" x2="897" y2="428" stroke="#808080" stroke-width="1.5"/>
+
+  <!-- Title Bar (#000080) -->
+  <rect x="4" y="4" width="892" height="26" fill="#000080"/>
+  <!-- Mini Folder Icon in Title Bar -->
+  <rect x="10" y="10" width="14" height="12" fill="#FFCC00" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="32" y="21" fill="#FFFFFF" font-size="13" font-weight="bold" class="win-font">C:\Featured_Projects - Exploring</text>
+
+  <!-- Window Controls [_][□][X] -->
+  <g transform="translate(826, 7)">
+    <rect x="0" y="0" width="20" height="19" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <line x1="1" y1="1" x2="19" y2="1" stroke="#FFFFFF" stroke-width="1.5"/>
+    <line x1="1" y1="1" x2="1" y2="18" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="10" y="14" text-anchor="middle" fill="#000000" font-size="12" font-weight="bold" class="win-font">_</text>
+
+    <rect x="22" y="0" width="20" height="19" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <line x1="23" y1="1" x2="41" y2="1" stroke="#FFFFFF" stroke-width="1.5"/>
+    <line x1="23" y1="1" x2="23" y2="18" stroke="#FFFFFF" stroke-width="1.5"/>
+    <rect x="27" y="4" width="10" height="10" fill="none" stroke="#000000" stroke-width="1.5"/>
+
+    <rect x="46" y="0" width="20" height="19" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <line x1="47" y1="1" x2="65" y2="1" stroke="#FFFFFF" stroke-width="1.5"/>
+    <line x1="47" y1="1" x2="47" y2="18" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="56" y="14" text-anchor="middle" fill="#000000" font-size="12" font-weight="bold" class="win-font">X</text>
+  </g>
+
+  <!-- Menu Bar -->
+  <rect x="4" y="31" width="892" height="22" fill="#C0C0C0"/>
+  <text x="14" y="46" fill="#000000" font-size="12" class="win-font">File    Edit    View    Go    Favorites    Help</text>
+  <line x1="4" y1="53" x2="896" y2="53" stroke="#808080" stroke-width="1"/>
+  <line x1="4" y1="54" x2="896" y2="54" stroke="#FFFFFF" stroke-width="1"/>
+
+  <!-- Address Bar -->
+  <text x="14" y="72" fill="#000000" font-size="11" class="win-font">Address</text>
+  <rect x="64" y="58" width="826" height="20" fill="#FFFFFF" stroke="#808080" stroke-width="1.5"/>
+  <text x="72" y="72" fill="#000000" font-size="11" class="mono-font">C:\Users\averma2988225-droid\Featured_Projects</text>
+
+  <!-- Inner Explorer Content Area (Inset White Box) -->
+  <rect x="8" y="84" width="884" height="314" fill="#FFFFFF"/>
+  <line x1="8" y1="84" x2="892" y2="84" stroke="#808080" stroke-width="2"/>
+  <line x1="8" y1="84" x2="8" y2="398" stroke="#808080" stroke-width="2"/>
+  <line x1="10" y1="86" x2="890" y2="86" stroke="#000000" stroke-width="1"/>
+  <line x1="10" y1="86" x2="10" y2="396" stroke="#000000" stroke-width="1"/>
+  <line x1="8" y1="398" x2="892" y2="398" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="892" y1="84" x2="892" y2="398" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- 2x3 Grid of Project Folders -->
+  <!-- Row 1, Col 1: MITRA.lnk -->
+  <g transform="translate(26, 102)">
+    <rect x="0" y="0" width="268" height="130" fill="#F4F4F4" stroke="#C0C0C0" stroke-width="1"/>
+    <use href="#win-folder" x="14" y="12"/>
+    <text x="64" y="27" fill="#000080" font-size="13" font-weight="bold" class="win-font">MITRA.lnk</text>
+    <text x="64" y="44" fill="#555555" font-size="11" class="mono-font">[JavaScript]</text>
+    <text x="14" y="72" fill="#000000" font-size="12" class="win-font">Suicide prevention &amp; mental</text>
+    <text x="14" y="89" fill="#000000" font-size="12" class="win-font">stability platform</text>
+    <rect x="14" y="102" width="84" height="18" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <text x="56" y="115" text-anchor="middle" fill="#000000" font-size="10" font-weight="bold" class="win-font">Open Folder</text>
+  </g>
+
+  <!-- Row 1, Col 2: DDOS-AI-Detector.lnk -->
+  <g transform="translate(316, 102)">
+    <rect x="0" y="0" width="268" height="130" fill="#F4F4F4" stroke="#C0C0C0" stroke-width="1"/>
+    <use href="#win-folder" x="14" y="12"/>
+    <text x="64" y="27" fill="#000080" font-size="13" font-weight="bold" class="win-font">DDOS-AI-Detector.lnk</text>
+    <text x="64" y="44" fill="#555555" font-size="11" class="mono-font">[Python]</text>
+    <text x="14" y="72" fill="#000000" font-size="12" class="win-font">Real-time ML DDoS detection</text>
+    <text x="14" y="89" fill="#000000" font-size="12" class="win-font">dashboard</text>
+    <rect x="14" y="102" width="84" height="18" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <text x="56" y="115" text-anchor="middle" fill="#000000" font-size="10" font-weight="bold" class="win-font">Open Folder</text>
+  </g>
+
+  <!-- Row 1, Col 3: QueryViz.lnk -->
+  <g transform="translate(606, 102)">
+    <rect x="0" y="0" width="268" height="130" fill="#F4F4F4" stroke="#C0C0C0" stroke-width="1"/>
+    <use href="#win-folder" x="14" y="12"/>
+    <text x="64" y="27" fill="#000080" font-size="13" font-weight="bold" class="win-font">QueryViz.lnk</text>
+    <text x="64" y="44" fill="#555555" font-size="11" class="mono-font">[Next.js / FastAPI]</text>
+    <text x="14" y="72" fill="#000000" font-size="12" class="win-font">Conversational BI text-to-SQL</text>
+    <text x="14" y="89" fill="#000000" font-size="12" class="win-font">dashboard</text>
+    <rect x="14" y="102" width="84" height="18" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <text x="56" y="115" text-anchor="middle" fill="#000000" font-size="10" font-weight="bold" class="win-font">Open Folder</text>
+  </g>
+
+  <!-- Row 2, Col 1: Red_vs_Blue_RL_Sim.lnk -->
+  <g transform="translate(26, 250)">
+    <rect x="0" y="0" width="268" height="130" fill="#F4F4F4" stroke="#C0C0C0" stroke-width="1"/>
+    <use href="#win-folder" x="14" y="12"/>
+    <text x="64" y="27" fill="#000080" font-size="13" font-weight="bold" class="win-font">Red_vs_Blue_RL_Sim.lnk</text>
+    <text x="64" y="44" fill="#555555" font-size="11" class="mono-font">[Gymnasium / Python]</text>
+    <text x="14" y="72" fill="#000000" font-size="12" class="win-font">PPO autonomous network</text>
+    <text x="14" y="89" fill="#000000" font-size="12" class="win-font">simulation</text>
+    <rect x="14" y="102" width="84" height="18" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <text x="56" y="115" text-anchor="middle" fill="#000000" font-size="10" font-weight="bold" class="win-font">Open Folder</text>
+  </g>
+
+  <!-- Row 2, Col 2: UPI_Fraud_Checker.lnk -->
+  <g transform="translate(316, 250)">
+    <rect x="0" y="0" width="268" height="130" fill="#F4F4F4" stroke="#C0C0C0" stroke-width="1"/>
+    <use href="#win-folder" x="14" y="12"/>
+    <text x="64" y="27" fill="#000080" font-size="13" font-weight="bold" class="win-font">UPI_Fraud_Checker.lnk</text>
+    <text x="64" y="44" fill="#555555" font-size="11" class="mono-font">[Flask / Python]</text>
+    <text x="14" y="72" fill="#000000" font-size="12" class="win-font">Isolation Forest fraud</text>
+    <text x="14" y="89" fill="#000000" font-size="12" class="win-font">detector</text>
+    <rect x="14" y="102" width="84" height="18" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <text x="56" y="115" text-anchor="middle" fill="#000000" font-size="10" font-weight="bold" class="win-font">Open Folder</text>
+  </g>
+
+  <!-- Row 2, Col 3: THREATSPECTRA.lnk -->
+  <g transform="translate(606, 250)">
+    <rect x="0" y="0" width="268" height="130" fill="#F4F4F4" stroke="#C0C0C0" stroke-width="1"/>
+    <use href="#win-folder" x="14" y="12"/>
+    <text x="64" y="27" fill="#000080" font-size="13" font-weight="bold" class="win-font">THREATSPECTRA.lnk</text>
+    <text x="64" y="44" fill="#555555" font-size="11" class="mono-font">[TypeScript]</text>
+    <text x="14" y="72" fill="#000000" font-size="12" class="win-font">Civic safety threat detection</text>
+    <text x="14" y="89" fill="#000000" font-size="12" class="win-font">system</text>
+    <rect x="14" y="102" width="84" height="18" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <text x="56" y="115" text-anchor="middle" fill="#000000" font-size="10" font-weight="bold" class="win-font">Open Folder</text>
+  </g>
+
+  <!-- Status Bar -->
+  <rect x="8" y="403" width="540" height="20" fill="#C0C0C0" stroke="#808080" stroke-width="1"/>
+  <text x="16" y="417" fill="#000000" font-size="11" class="win-font">6 object(s) (Disk free space: 1.44 MB)</text>
+  <rect x="554" y="403" width="338" height="20" fill="#C0C0C0" stroke="#808080" stroke-width="1"/>
+  <text x="562" y="417" fill="#000000" font-size="11" class="win-font">My Computer</text>
+</svg>
