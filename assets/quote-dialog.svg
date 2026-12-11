@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 185" width="100%">
+  <style>
+    .win-font { font-family: 'Tahoma', 'MS Sans Serif', Arial, sans-serif; }
+    .mono-font { font-family: 'Courier New', Consolas, monospace; }
+  </style>
+
+  <!-- Outer Window Frame -->
+  <rect x="0" y="0" width="900" height="185" fill="#C0C0C0"/>
+  <path d="M0 0 H900 V2 H2 V185 H0 Z" fill="#FFFFFF"/>
+  <path d="M898 2 H900 V185 H0 V183 H898 Z" fill="#000000"/>
+  <path d="M896 4 H898 V183 H2 V181 H896 Z" fill="#808080"/>
+
+  <!-- Title Bar -->
+  <rect x="4" y="4" width="892" height="26" fill="#000080"/>
+  <text x="14" y="21" class="win-font" font-size="13" font-weight="bold" fill="#FFFFFF">Tip_of_the_Day.exe</text>
+
+  <!-- Window Controls [?][X] -->
+  <g transform="translate(848, 7)">
+    <rect x="0" y="0" width="20" height="19" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <path d="M1 1 H19 V2 H2 V18 H1 Z" fill="#FFFFFF"/>
+    <text x="10" y="14" text-anchor="middle" class="win-font" font-size="13" font-weight="bold" fill="#000000">?</text>
+
+    <rect x="24" y="0" width="20" height="19" fill="#C0C0C0" stroke="#000000" stroke-width="1"/>
+    <path d="M25 1 H43 V2 H26 V18 H25 Z" fill="#FFFFFF"/>
+    <line x1="29" y1="5" x2="39" y2="14" stroke="#000000" stroke-width="2"/>
+    <line x1="39" y1="5" x2="29" y2="14" stroke="#000000" stroke-width="2"/>
+  </g>
+
+  <!-- Retro Yellow Lightbulb / Info Badge on Left -->
+  <g transform="translate(34, 48)">
+    <!-- Light rays -->
+    <line x1="28" y1="0" x2="28" y2="8" stroke="#808000" stroke-width="2.5"/>
+    <line x1="6" y1="10" x2="12" y2="16" stroke="#808000" stroke-width="2.5"/>
+    <line x1="50" y1="10" x2="44" y2="16" stroke="#808000" stroke-width="2.5"/>
+    <line x1="0" y1="30" x2="8" y2="30" stroke="#808000" stroke-width="2.5"/>
+    <line x1="56" y1="30" x2="48" y2="30" stroke="#808000" stroke-width="2.5"/>
+    <!-- Bulb glass -->
+    <path d="M14 28 C14 18 20 12 28 12 C36 12 42 18 42 28 C42 35 37 39 36 45 H20 C19 39 14 35 14 28 Z" fill="#FFFF00" stroke="#000000" stroke-width="2"/>
+    <!-- Highlight & filament -->
+    <path d="M20 22 C20 19 22 17 25 17" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    <path d="M24 45 V33 L28 29 L32 33 V45" fill="none" stroke="#808000" stroke-width="1.5"/>
+    <!-- Screw base -->
+    <rect x="20" y="45" width="16" height="5" fill="#C0C0C0" stroke="#000000" stroke-width="1.5"/>
+    <rect x="20" y="50" width="16" height="5" fill="#808080" stroke="#000000" stroke-width="1.5"/>
+    <rect x="23" y="55" width="10" height="4" fill="#000000"/>
+  </g>
+
+  <!-- Quote Content Area -->
+  <text x="116" y="72" class="win-font" font-size="13" font-weight="bold" fill="#000080">Did you know...</text>
+  <rect x="116" y="82" width="756" height="44" fill="#FFFFFF"/>
+  <path d="M116 82 H872 V83 H117 V126 H116 Z" fill="#808080"/>
+  <path d="M871 83 H872 V126 H116 V125 H871 Z" fill="#DFDFDF"/>
+  <text x="130" y="109" class="mono-font" font-size="15.5" font-weight="bold" fill="#000000">&quot;Code is like humor. When you have to explain it, it&apos;s bad.&quot;</text>
+
+  <!-- 3D Beveled [ OK ] Button at Bottom Right -->
+  <g transform="translate(766, 138)">
+    <rect x="0" y="0" width="106" height="30" fill="#C0C0C0" stroke="#000000" stroke-width="1.5"/>
+    <path d="M2 2 H104 V4 H4 V28 H2 Z" fill="#FFFFFF"/>
+    <path d="M103 3 H105 V29 H2 V27 H103 Z" fill="#808080"/>
+    <rect x="6" y="5" width="94" height="20" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="2,2"/>
+    <text x="53" y="20" text-anchor="middle" class="win-font" font-size="13" font-weight="bold" fill="#000000">OK</text>
+  </g>
+</svg>
