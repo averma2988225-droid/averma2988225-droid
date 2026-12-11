@@ -74,7 +74,7 @@
   <text x="44" y="160" class="mono-font" font-size="14.5" font-weight="bold" fill="#111111">Full-stack web platforms with Python, TypeScript, Flask, FastAPI &amp; Next.js</text>
 
   <text x="26" y="196" class="mono-font" font-size="14.5" font-weight="bold" fill="#000080">&gt;</text>
-  <text x="44" y="196" class="mono-font" font-size="14.5" font-weight="bold" fill="#111111">High-impact open-source contributions &amp; collaborative developer tooling</text>
+  <text x="44" y="196" class="mono-font" font-size="14.5" font-weight="bold" fill="#111111">Open-source contributions &amp; collaborative developer tooling</text>
 
   <!-- Blinking Cursor -->
   <rect x="26" y="218" width="8" height="16" fill="#000080">
