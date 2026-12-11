@@ -26,9 +26,6 @@ I build practical products across AI/ML, intelligent dashboards, security-focuse
 
 <img src="./assets/featured-projects.svg" width="100%" alt="C:\Featured_Projects - Windows 95 Explorer"/>
 
-<br/>
-
-**[MITRA](https://github.com/averma2988225-droid/MITRA)** · **[DDOS-AI-Detector](https://github.com/averma2988225-droid/DDOS-AI-Detector)** · **QueryViz** · **[Red_vs_Blue_RL_Sim](https://github.com/averma2988225-droid/RED-TEAM-VS-BLUE-TEAM)** · **[UPI_Fraud_Checker](https://github.com/averma2988225-droid/Upi-_Fraud_checker)** · **THREATSPECTRA**
 
 </div>
 
