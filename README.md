@@ -4,10 +4,10 @@
 <img src="assets/hacker-typing.svg" width="100%" alt="Hooded hacker typing while monitors scroll code"/>
 
 ```text
-   ___  __  ____  __________ __
-  / _ | \ \/ / / / / __/ // /
- / __ |  \  / /_/ /\ \/ _  / 
-/_/ |_|  /_/\____/___/_//_/  
+    ___   __  ____  _______ __  __
+   /   | / / / / / / / ___// / / /
+  / /| |/ /_/ / /_/ /\__ \/ /_/ /
+ /_/ |_| /___/\____//____/_/ /_/
 ```
 
 # Welcome to Ayush's Digital Universe
@@ -24,8 +24,7 @@ I build practical products across AI/ML, intelligent dashboards, security-focuse
 
 <div align="center">
 
-<img src="./assets/featured-projects.svg" width="100%" alt="C:\Featured_Projects - Windows 95 Explorer"/>
-
+<img src="./assets/featured-projects.svg" width="100%" alt="Featured Projects - Windows 95 Explorer"/>
 
 </div>
 
@@ -53,20 +52,26 @@ I build practical products across AI/ML, intelligent dashboards, security-focuse
 
 ## What I'm Working On
 
-- Building AI-assisted products with real-world utility
-- Exploring reinforcement learning, cyber security, and intelligent automation
-- Shipping full-stack apps with Python, TypeScript, Flask, FastAPI, and Next.js
-- Contributing to practical open source and collaborative projects
+<div align="center">
+
+<img src="./assets/notes-window.svg" width="100%" alt="README_Tasks.txt - Notepad"/>
+
+</div>
 
 ---
 
 ## Connect With Me
 
-LinkedIn: [ayush-verma-010a69367](https://www.linkedin.com/in/ayush-verma-010a69367)
+<div align="center">
 
-Email: [averma2988225@gmail.com](mailto:averma2988225@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000080?style=flat-square&logo=vercel&logoColor=white)](https://my-portfolio-droid.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-verma-010a69367)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:averma2988225@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/averma2988225-droid)
 
 `CREEPY ELECTRON OS v2026` · Made with love in India
+
+</div>
 
 ---
 
@@ -74,10 +79,6 @@ Email: [averma2988225@gmail.com](mailto:averma2988225@gmail.com)
 
 <div align="center">
 
-> "Code is like humor. When you have to explain it, it's bad."
+<img src="./assets/quote-dialog.svg" width="100%" alt="Tip_of_the_Day.exe - Dev Quote"/>
 
 </div>
-
----
-
-**From [averma2988225-droid](https://github.com/averma2988225-droid)**
